@@ -38,4 +38,5 @@ These local paths also work when automatic skill discovery is unavailable.
 | CLI commands and bootstrap boundaries | [admidio-cli](.agents/skills/admidio-cli/SKILL.md) |
 | Plugin implementation and lifecycle | [admidio-plugins](.agents/skills/admidio-plugins/SKILL.md) |
 | Regression tests and database test execution | [admidio-testing](.agents/skills/admidio-testing/SKILL.md) |
+| Event test data seeding and iCal export | [admidio-events-ical-export](.agents/skills/admidio-events-ical-export/SKILL.md) |
 | Commits and format-patch delivery | [admidio-git-delivery](.agents/skills/admidio-git-delivery/SKILL.md) |
